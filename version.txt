@@ -1,0 +1,1 @@
+VSVersionInfo(ffi=FixedFileInfo(filevers=(1,0,1,0), prodvers=(1,0,1,0)), kids=[StringFileInfo([StringTable('042A04B0', [StringStruct('FileDescription', 'HoSoPDF'), StringStruct('FileVersion', '1.0.1'), StringStruct('ProductName', 'HoSoPDF'), StringStruct('ProductVersion', '1.0.1')])]), VarFileInfo([VarStruct('Translation', [1066, 1200])])])
